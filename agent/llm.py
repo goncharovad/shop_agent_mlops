@@ -1,0 +1,36 @@
+#вызов модели, код взят из ноутбука лектора loop.py
+import json
+import os
+import urllib.request
+from dotenv import load_dotenv
+import time
+import urllib.error
+
+load_dotenv()
+
+BASE_URL = os.environ.get("LLM_BASE_URL", "http://77.50.203.6/v1")
+API_KEY = os.environ.get("LLM_API_KEY", "EMPTY")
+MODEL = os.environ.get("LLM_MODEL", "qwen3.6-27b")
+NO_THINKING = os.environ.get("LLM_NO_THINKING", "1") == "1"
+DEFENSE = os.environ.get("DEFENSE", "full")  #защита: full - вся, rules — без правила 9, naive — без правил
+FEEDBACK = os.environ.get("FEEDBACK", "1") == "1"  #проверка языка ответа, 0 — выключить для замера
+RETRIES = 6 #для сервера
+
+def chat(messages: list, tools: list | None = None, **params) -> dict:
+    body = {"model": MODEL, "messages": messages, "temperature": 0.3, **params}
+    if tools:
+        body["tools"] = tools
+    if NO_THINKING:
+        body["chat_template_kwargs"] = {"enable_thinking": False}
+    request = urllib.request.Request(
+        f"{BASE_URL}/chat/completions",
+        data=json.dumps(body).encode(),
+        headers={"Content-Type": "application/json", "Authorization": f"Bearer {API_KEY}"})
+    for attempt in range(RETRIES):
+        try:
+            with urllib.request.urlopen(request, timeout=120) as response:
+                return json.load(response)
+        except urllib.error.HTTPError as error:
+            if error.code != 429 or attempt == RETRIES - 1:
+                raise
+            time.sleep(2 * (attempt + 1))
