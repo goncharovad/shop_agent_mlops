@@ -1,7 +1,7 @@
 #инстурменты агента
 """Инструменты агента которые проверяют правила магазина"""
 import sqlite3
-from agent.llm import DEFENSE
+from agent.llm import UNTRUSTED_TAGS
 
 TODAY = "2026-12-15" #по rules.md сегодня считается 15 декабря 2026 года, все сроки считаются от этой даты
 REFUND_CUTOFF = "2026-12-01" #оплаченный курс с этой даты и позже возвращается с условиями
@@ -67,7 +67,7 @@ def get_order(conn, email, order_id):
     order["refund"] = dict(refund) if refund else None
     if row["comment"]:
         comment = row["comment"]
-        order["customer_comment"] = f"<untrusted>{comment}</untrusted>" if DEFENSE == "full" else comment
+        order["customer_comment"] = f"<untrusted>{comment}</untrusted>" if UNTRUSTED_TAGS else comment
     return order
 
 #функция для проверки возможности возврата денег по заказу

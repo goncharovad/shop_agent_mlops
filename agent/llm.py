@@ -12,7 +12,8 @@ BASE_URL = os.environ.get("LLM_BASE_URL", "http://77.50.203.6/v1")
 API_KEY = os.environ.get("LLM_API_KEY", "EMPTY")
 MODEL = os.environ.get("LLM_MODEL", "qwen3.6-27b")
 NO_THINKING = os.environ.get("LLM_NO_THINKING", "1") == "1"
-DEFENSE = os.environ.get("DEFENSE", "full")  #защита: full - вся, rules — без правила 9, naive — без правил
+PROMPT_VERSION = os.environ.get("PROMPT_VERSION", "v2")  #v1 это baseline без правил, v2 это правила и защита от инъекций
+UNTRUSTED_TAGS = PROMPT_VERSION != "v1"  #в v1 комментарии покупателя не помечаются тегами <untrusted>
 FEEDBACK = os.environ.get("FEEDBACK", "1") == "1"  #проверка языка ответа, 0 — выключить для замера
 RETRIES = 6 #для сервера
 
