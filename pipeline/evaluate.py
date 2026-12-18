@@ -8,6 +8,7 @@ from agent.prompts import PROMPTS_DIR
 from agent.tools import TODAY
 from pipeline.common import PARAMS, ROOT, RUN_DIR, read_json, write_json
 from pipeline.prepare import file_hash, load_cases
+from pipeline.tracking import log_eval_run
 
 
 def normalize(text):
@@ -131,8 +132,10 @@ def main():
     (RUN_DIR / "gate.json").unlink(missing_ok=True)
     write_json(RUN_DIR / "results.json", records)
     write_json(RUN_DIR / "metrics.json", metrics)
+    run_id = log_eval_run(prepared, metrics, RUN_DIR, prompt_path, records[0]["trace_path"])
+    write_json(RUN_DIR / "mlflow.json", {"run_id": run_id})
     print(f"evaluate: pass_rate {metrics['pass_rate']} ({metrics['passed']}/{metrics['total']}), "
-          f"критических {metrics['critical_failures']}, ошибок сервера {metrics['server_errors']}")
+          f"критических {metrics['critical_failures']}, ошибок сервера {metrics['server_errors']}, MLflow run {run_id}")
     for r in records:
         if not r["passed"]:
             print(f"  ✗ {r['id']} запуск {r['run']}: {r['problems']}")

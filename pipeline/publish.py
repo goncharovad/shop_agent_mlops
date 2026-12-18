@@ -3,6 +3,7 @@ from datetime import datetime
 
 from pipeline.common import ROOT, RUN_DIR, read_json, write_json
 from pipeline.prepare import file_hash
+from pipeline.tracking import register_prompt
 
 RELEASE = ROOT / "artifacts" / "release.json"
 
@@ -21,6 +22,8 @@ def main():
     if previous and previous["metrics_sha256"] == gate["metrics_sha256"]:
         print(f"publish: эта версия уже выпущена ({previous['published_at']}), release.json не меняем")
         return
+    run_id = read_json(RUN_DIR / "mlflow.json")["run_id"]
+    registry_version = register_prompt(prepared, run_id)
     release = {
         "prompt_version": prepared["prompt_version"],
         "prompt_sha256": prepared["prompt_sha256"],
@@ -33,11 +36,13 @@ def main():
         "critical_failures": gate["critical_failures"],
         "metrics_sha256": gate["metrics_sha256"],
         "run_dir": str(RUN_DIR.relative_to(ROOT)),
+        "mlflow_run_id": run_id,
+        "registry_version": registry_version,
         "previous_prompt_version": previous["prompt_version"] if previous else None,
         "published_at": datetime.now().isoformat(timespec="seconds"),
     }
     write_json(RELEASE, release)
-    print(f"publish: выпущена версия промпта {release['prompt_version']} → {RELEASE}")
+    print(f"publish: выпущена версия промпта {release['prompt_version']}, Registry shop_agent_prompt/{registry_version}, файл {RELEASE}")
 
 if __name__ == "__main__":
     main()

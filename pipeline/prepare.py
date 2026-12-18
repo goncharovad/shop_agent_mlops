@@ -72,7 +72,7 @@ def main():
         "prepared_at": datetime.now().isoformat(timespec="seconds"),
     }
     write_json(RUN_DIR / "prepared.json", prepared)
-    print(f"prepare: {len(cases)} случаев, промпт {PROMPT_VERSION}, режим {LLM_MODE} → {RUN_DIR / 'prepared.json'}")
+    print(f"prepare: {len(cases)} случаев, промпт {PROMPT_VERSION}, режим {LLM_MODE}, файл {RUN_DIR / 'prepared.json'}")
 
 
 if __name__ == "__main__":
