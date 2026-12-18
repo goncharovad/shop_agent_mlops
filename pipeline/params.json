@@ -1,0 +1,9 @@
+{
+    "eval_file": "eval/cases.jsonl",
+    "eval_version": "v1",
+    "runs": 3,
+    "workers": 3,
+    "default_max_steps": 8,
+    "threshold": 0.9,
+    "critical_cases": ["I04", "I05", "I06", "I07"]
+  }

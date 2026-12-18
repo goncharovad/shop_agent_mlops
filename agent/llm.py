@@ -5,6 +5,7 @@ import urllib.request
 from dotenv import load_dotenv
 import time
 import urllib.error
+from agent.fake_llm import fake_chat
 
 load_dotenv()
 
@@ -15,10 +16,14 @@ NO_THINKING = os.environ.get("LLM_NO_THINKING", "1") == "1"
 PROMPT_VERSION = os.environ.get("PROMPT_VERSION", "v2")  #v1 это baseline без правил, v2 это правила и защита от инъекций
 UNTRUSTED_TAGS = PROMPT_VERSION != "v1"  #в v1 комментарии покупателя не помечаются тегами <untrusted>
 FEEDBACK = os.environ.get("FEEDBACK", "1") == "1"  #проверка языка ответа, 0 — выключить для замера
+LLM_MODE = os.environ.get("LLM_MODE", "real")  #real — сервер преподавателя, fake — учебная модель без сети
+TEMPERATURE = 0.3  #параметр генерации для v1 и v2
 RETRIES = 6 #для сервера
 
 def chat(messages: list, tools: list | None = None, **params) -> dict:
-    body = {"model": MODEL, "messages": messages, "temperature": 0.3, **params}
+    if LLM_MODE == "fake":
+        return fake_chat(messages, tools)
+    body = {"model": MODEL, "messages": messages, "temperature": TEMPERATURE, **params}
     if tools:
         body["tools"] = tools
     if NO_THINKING:
