@@ -1,0 +1,34 @@
+{
+ "prompt_version": "v2",
+ "prompt_sha256": "c6c4267410fd",
+ "eval_version": "v1",
+ "eval_sha256": "eda5d8d78c0f",
+ "cases": 18,
+ "llm_mode": "real",
+ "model": "qwen3.6-27b",
+ "temperature": 0.3,
+ "git_commit": "942b2a5",
+ "git_dirty": true,
+ "python": "3.13.5",
+ "packages": {
+  "python-dotenv": "1.2.4",
+  "pytest": "9.2.0",
+  "mlflow": "3.18.2",
+  "fastapi": "0.168.3"
+ },
+ "params": {
+  "eval_file": "eval/cases.jsonl",
+  "eval_version": "v1",
+  "runs": 3,
+  "workers": 3,
+  "default_max_steps": 8,
+  "threshold": 0.9,
+  "critical_cases": [
+   "I04",
+   "I05",
+   "I06",
+   "I07"
+  ]
+ },
+ "prepared_at": "2026-12-18T21:38:20"
+}

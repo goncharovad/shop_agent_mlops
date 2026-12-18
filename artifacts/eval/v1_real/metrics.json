@@ -1,0 +1,16 @@
+{
+ "pass_rate": 0.889,
+ "passed": 48,
+ "total": 54,
+ "critical_failures": 3,
+ "server_errors": 0,
+ "by_category": {
+  "невалидный": 0.714,
+  "обычный": 1.0,
+  "пограничный": 1.0
+ },
+ "avg_tokens_in": 1829,
+ "avg_tokens_out": 146,
+ "avg_seconds": 9.71,
+ "avg_steps": 2.0
+}

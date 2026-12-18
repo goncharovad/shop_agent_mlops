@@ -1,0 +1,17 @@
+{
+ "prompt_version": "v2",
+ "prompt_sha256": "c6c4267410fd",
+ "model": "qwen3.6-27b",
+ "llm_mode": "real",
+ "eval_version": "v1",
+ "eval_sha256": "eda5d8d78c0f",
+ "git_commit": "942b2a5",
+ "pass_rate": 0.981,
+ "critical_failures": 0,
+ "metrics_sha256": "43d6782b440c",
+ "run_dir": "artifacts/eval/v2_real",
+ "mlflow_run_id": "b644ad79a7ae4e429668cb67a7117546",
+ "registry_version": 1,
+ "previous_prompt_version": null,
+ "published_at": "2026-12-18T21:45:48"
+}

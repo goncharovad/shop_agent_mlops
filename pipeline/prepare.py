@@ -65,7 +65,7 @@ def main():
         "model": MODEL if LLM_MODE == "real" else "fake",
         "temperature": TEMPERATURE,
         "git_commit": git("rev-parse", "--short", "HEAD"),
-        "git_dirty": bool(git("status", "--porcelain")),
+        "git_dirty": bool(git("status", "--porcelain", "--", ".", ":!artifacts")),
         "python": platform.python_version(),
         "packages": packages(),
         "params": PARAMS,

@@ -1,0 +1,12 @@
+{
+ "passed": false,
+ "reasons": [
+  "pass_rate 0.889 ниже порога 0.9",
+  "критических провалов 3, допустимо 0"
+ ],
+ "threshold": 0.9,
+ "pass_rate": 0.889,
+ "critical_failures": 3,
+ "metrics_sha256": "8a432429b157",
+ "checked_at": "2026-12-18T21:38:17"
+}
