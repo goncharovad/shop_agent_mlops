@@ -12,3 +12,4 @@ airflow_home/
 *.log
 CLAUDE.md
 artifacts/eval/*_fake/
+.venv-airflow/

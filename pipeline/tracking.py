@@ -1,4 +1,5 @@
 """Запись в MLflow"""
+import os
 import mlflow
 
 from agent.prompts import load_prompt
@@ -31,6 +32,7 @@ def log_eval_run(prepared, metrics, run_dir, prompt_path, trace_path):
             "threshold": prepared["params"]["threshold"]})
         mlflow.set_tags({
             "git_commit": prepared["git_commit"],
+            "airflow_dag_run_id": os.environ.get("AIRFLOW_CTX_DAG_RUN_ID", "manual"),
             "git_dirty": prepared["git_dirty"],
             "prompt_sha256": prepared["prompt_sha256"],
             "eval_sha256": prepared["eval_sha256"],
