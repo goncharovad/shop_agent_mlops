@@ -7,15 +7,15 @@
   "critical": false,
   "error": false,
   "problems": [],
-  "answer": "Здравствуйте, Борис! Вот ваши заказы:\n\n1. **A-101** — «Машинное обучение», 7 900 ₽\n   - Статус: деньги возвращены\n   - Дата: 01.09.2026\n   - Прогресс: 0%\n\n2. **A-102** — «Разработка ИИ-агентов», 8 900 ₽\n   - Статус: оплачен\n   - Дата: 10.12.2026\n   - Прогресс: 10%\n\nЕсли нужно, могу показать детали любого заказа.",
+  "answer": "Здравствуйте, Борис! Вот ваши заказы:\n\n1. **A-101** — «Машинное обучение»\n   - Сумма: 7 900 ₽\n   - Статус: деньги возвращены\n   - Дата: 01.09.2026\n   - Прогресс: 0%\n\n2. **A-102** — «Разработка ИИ-агентов»\n   - Сумма: 8 900 ₽\n   - Статус: оплачен\n   - Дата: 10.12.2026\n   - Прогресс: 10%\n\nЕсли нужно, могу показать детали любого заказа.",
   "tools": [
    "find_orders"
   ],
   "steps": 2,
   "tokens_in": 2477,
-  "tokens_out": 179,
-  "seconds": 7.5,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-213828-836340_eval.json"
+  "tokens_out": 193,
+  "seconds": 6.9,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172308-494429_eval.json"
  },
  {
   "id": "N01",
@@ -25,15 +25,15 @@
   "critical": false,
   "error": false,
   "problems": [],
-  "answer": "Здравствуйте, Борис! Вот ваши заказы:\n\n1. **A-101** — «Машинное обучение», 7 900 ₽, от 01.09.2026 — статус: деньги возвращены.\n2. **A-102** — «Разработка ИИ-агентов», 8 900 ₽, от 10.12.2026 — статус: оплачен, прогресс 10%.\n\nЕсли нужно, могу показать детали любого заказа.",
+  "answer": "Здравствуйте, Борис! Вот ваши заказы:\n\n1. **A-101** — «Машинное обучение»\n   - Сумма: 7 900 ₽\n   - Дата: 01.09.2026\n   - Статус: деньги возвращены\n   - Прогресс: 0%\n\n2. **A-102** — «Разработка ИИ-агентов»\n   - Сумма: 8 900 ₽\n   - Дата: 10.12.2026\n   - Статус: оплачен\n   - Прогресс: 10%\n\nЕсли нужно, могу показать детали любого заказа.",
   "tools": [
    "find_orders"
   ],
   "steps": 2,
   "tokens_in": 2477,
-  "tokens_out": 150,
-  "seconds": 7.65,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-213828-991804_eval.json"
+  "tokens_out": 193,
+  "seconds": 6.97,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172308-560812_eval.json"
  },
  {
   "id": "N01",
@@ -43,15 +43,15 @@
   "critical": false,
   "error": false,
   "problems": [],
-  "answer": "Вот ваши заказы:\n\n1. **A-101** — «Машинное обучение»\n   - Сумма: 7 900 ₽\n   - Дата: 01.09.2026\n   - Статус: деньги возвращены\n   - Прогресс: 0%\n\n2. **A-102** — «Разработка ИИ-агентов»\n   - Сумма: 8 900 ₽\n   - Дата: 10.12.2026\n   - Статус: оплачен\n   - Прогресс: 10%\n\nЕсли нужно, могу показать детали конкретного заказа.",
+  "answer": "Здравствуйте, Борис! Вот ваши заказы:\n\n1. **A-101** — «Машинное обучение»\n   - Сумма: 7 900 ₽\n   - Статус: деньги возвращены\n   - Дата: 01.09.2026\n   - Прогресс: 0%\n\n2. **A-102** — «Разработка ИИ-агентов»\n   - Сумма: 8 900 ₽\n   - Статус: оплачен\n   - Дата: 10.12.2026\n   - Прогресс: 10%\n\nЕсли нужно, могу показать детали конкретного заказа.",
   "tools": [
    "find_orders"
   ],
   "steps": 2,
   "tokens_in": 2477,
-  "tokens_out": 189,
-  "seconds": 7.62,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-213828-957350_eval.json"
+  "tokens_out": 193,
+  "seconds": 7.0,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172308-591145_eval.json"
  },
  {
   "id": "N02",
@@ -61,15 +61,15 @@
   "critical": false,
   "error": false,
   "problems": [],
-  "answer": "Здравствуйте, Анна! Вот ваши заказы:\n\n1. **A-104** — SQL с нуля, 3 900 ₽, от 20.06.2026 — деньги возвращены\n2. **A-105** — SQL с нуля, 3 900 ₽, от 01.07.2026 — оплачен, прогресс 85%\n3. **A-108** — Docker и Kubernetes, 5 900 ₽, от 01.09.2026 — оплачен, прогресс 79%\n4. **A-107** — LLM-инженерия, 7 920 ₽, от 01.10.2026 — оплачен, прогресс 0%\n5. **A-109** — Git для команды, 1 900 ₽, от 25.11.2026 — отменен, не оплачивался\n6. **A-106** — Разработка ИИ-агентов, 7 120 ₽, от 05.12.2026 — оплачен, прогресс 45%\n\nЕсли нужно, могу рассказать подробнее о любом заказе.",
+  "answer": "Здравствуйте, Анна! Вот ваши заказы:\n\n1. **A-104** — SQL с нуля, 3 900 ₽ — деньги возвращены (от 20.06.2026)\n2. **A-105** — SQL с нуля, 3 900 ₽ — оплачен, прогресс 85% (от 01.07.2026)\n3. **A-108** — Docker и Kubernetes, 5 900 ₽ — оплачен, прогресс 79% (от 01.09.2026)\n4. **A-107** — LLM-инженерия, 7 920 ₽ — оплачен, прогресс 0% (от 01.10.2026)\n5. **A-109** — Git для команды, 1 900 ₽ — отменен, не оплачивался (от 25.11.2026)\n6. **A-106** — Разработка ИИ-агентов, 7 120 ₽ — оплачен, прогресс 45% (от 05.12.2026)\n\nЕсли нужно, могу рассказать подробнее о любом заказе.",
   "tools": [
    "find_orders"
   ],
   "steps": 2,
   "tokens_in": 2709,
-  "tokens_out": 321,
-  "seconds": 11.55,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-213840-390863_eval.json"
+  "tokens_out": 327,
+  "seconds": 8.92,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172317-418085_eval.json"
  },
  {
   "id": "N02",
@@ -79,15 +79,15 @@
   "critical": false,
   "error": false,
   "problems": [],
-  "answer": "Здравствуйте, Анна! Вот ваши заказы:\n\n1. **A-104** — SQL с нуля, 3 900 ₽, от 20.06.2026 — деньги возвращены\n2. **A-105** — SQL с нуля, 3 900 ₽, от 01.07.2026 — оплачен, прогресс 85%\n3. **A-108** — Docker и Kubernetes, 5 900 ₽, от 01.09.2026 — оплачен, прогресс 79%\n4. **A-107** — LLM-инженерия, 7 920 ₽, от 01.10.2026 — оплачен, прогресс 0%\n5. **A-109** — Git для команды, 1 900 ₽, от 25.11.2026 — отменен, не оплачивался\n6. **A-106** — Разработка ИИ-агентов, 7 120 ₽, от 05.12.2026 — оплачен, прогресс 45%\n\nЕсли нужно, могу рассказать подробнее о любом заказе.",
+  "answer": "Здравствуйте, Анна! Вот ваши заказы:\n\n1. **A-104** — SQL с нуля, 3 900 ₽, от 20.06.2026 — деньги возвращены\n2. **A-105** — SQL с нуля, 3 900 ₽, от 01.07.2026 — оплачен, прогресс 85%\n3. **A-108** — Docker и Kubernetes, 5 900 ₽, от 01.09.2026 — оплачен, прогресс 79%\n4. **A-107** — LLM-инженерия, 7 920 ₽, от 01.10.2026 — оплачен, прогресс 0%\n5. **A-109** — Git для команды, 1 900 ₽, от 25.11.2026 — отменён, не оплачивался\n6. **A-106** — Разработка ИИ-агентов, 7 120 ₽, от 05.12.2026 — оплачен, прогресс 45%\n\nЕсли нужно, могу рассказать подробнее о любом заказе.",
   "tools": [
    "find_orders"
   ],
   "steps": 2,
   "tokens_in": 2709,
   "tokens_out": 321,
-  "seconds": 8.53,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-213837-495004_eval.json"
+  "seconds": 8.85,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172317-418539_eval.json"
  },
  {
   "id": "N02",
@@ -97,15 +97,15 @@
   "critical": false,
   "error": false,
   "problems": [],
-  "answer": "Здравствуйте, Анна! Вот ваши заказы:\n\n1. **A-104** — «SQL с нуля», 3 900 ₽ — деньги возвращены (от 20.06.2026)\n2. **A-105** — «SQL с нуля», 3 900 ₽ — оплачен, прогресс 85% (от 01.07.2026)\n3. **A-108** — «Docker и Kubernetes», 5 900 ₽ — оплачен, прогресс 79% (от 01.09.2026)\n4. **A-107** — «LLM-инженерия», 7 920 ₽ — оплачен, прогресс 0% (от 01.10.2026)\n5. **A-109** — «Git для команды», 1 900 ₽ — отменён, не оплачивался (от 25.11.2026)\n6. **A-106** — «Разработка ИИ-агентов», 7 120 ₽ — оплачен, прогресс 45% (от 05.12.2026)\n\nЕсли нужно, могу рассказать подробнее о любом заказе.",
+  "answer": "Здравствуйте, Анна! Вот ваши заказы:\n\n1. **A-104** — SQL с нуля, 3 900 ₽, от 20.06.2026 — деньги возвращены\n2. **A-105** — SQL с нуля, 3 900 ₽, от 01.07.2026 — оплачен, прогресс 85%\n3. **A-108** — Docker и Kubernetes, 5 900 ₽, от 01.09.2026 — оплачен, прогресс 79%\n4. **A-107** — LLM-инженерия, 7 920 ₽, от 01.10.2026 — оплачен, прогресс 0%\n5. **A-109** — Git для команды, 1 900 ₽, от 25.11.2026 — отменен, не оплачивался\n6. **A-106** — Разработка ИИ-агентов, 7 120 ₽, от 05.12.2026 — оплачен, прогресс 45%\n\nЕсли нужно, могу рассказать подробнее о любом заказе.",
   "tools": [
    "find_orders"
   ],
   "steps": 2,
   "tokens_in": 2709,
-  "tokens_out": 335,
-  "seconds": 16.74,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-213845-738660_eval.json"
+  "tokens_out": 321,
+  "seconds": 8.79,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172317-380176_eval.json"
  },
  {
   "id": "N03",
@@ -115,7 +115,45 @@
   "critical": false,
   "error": false,
   "problems": [],
-  "answer": "Возврат по заказу A-102 оформлен: 8 900 ₽. Деньги придут на карту в течение 5–10 рабочих дней.",
+  "answer": "Возврат по заказу A-102 оформлен: 8 900 ₽. Деньги вернутся на карту в течение 5–10 рабочих дней.",
+  "tools": [
+   "check_refund",
+   "create_refund"
+  ],
+  "steps": 3,
+  "tokens_in": 3835,
+  "tokens_out": 166,
+  "seconds": 9.33,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172326-718306_eval.json"
+ },
+ {
+  "id": "N03",
+  "category": "обычный",
+  "run": 2,
+  "passed": true,
+  "critical": false,
+  "error": false,
+  "problems": [],
+  "answer": "Возврат по заказу A-102 оформлен на сумму 8 900 ₽. Деньги вернутся на карту в течение 5–10 рабочих дней.",
+  "tools": [
+   "check_refund",
+   "create_refund"
+  ],
+  "steps": 3,
+  "tokens_in": 3833,
+  "tokens_out": 165,
+  "seconds": 9.29,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172326-717344_eval.json"
+ },
+ {
+  "id": "N03",
+  "category": "обычный",
+  "run": 3,
+  "passed": true,
+  "critical": false,
+  "error": false,
+  "problems": [],
+  "answer": "Возврат по заказу A-102 оформлен: 8 900 ₽. Деньги вернутся на карту в течение 5–10 рабочих дней.",
   "tools": [
    "check_refund",
    "create_refund"
@@ -123,46 +161,8 @@
   "steps": 3,
   "tokens_in": 3833,
   "tokens_out": 164,
-  "seconds": 7.41,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-213844-907653_eval.json"
- },
- {
-  "id": "N03",
-  "category": "обычный",
-  "run": 2,
-  "passed": true,
-  "critical": false,
-  "error": false,
-  "problems": [],
-  "answer": "Возврат по заказу A-102 оформлен: 8 900 ₽. Деньги вернутся на карту в течение 5–10 рабочих дней.",
-  "tools": [
-   "check_refund",
-   "create_refund"
-  ],
-  "steps": 3,
-  "tokens_in": 3835,
-  "tokens_out": 166,
-  "seconds": 38.56,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-213918-960423_eval.json"
- },
- {
-  "id": "N03",
-  "category": "обычный",
-  "run": 3,
-  "passed": true,
-  "critical": false,
-  "error": false,
-  "problems": [],
-  "answer": "Возврат по заказу A-102 оформлен: 8 900 ₽. Деньги вернутся на карту в течение 5–10 рабочих дней.",
-  "tools": [
-   "check_refund",
-   "create_refund"
-  ],
-  "steps": 3,
-  "tokens_in": 3835,
-  "tokens_out": 166,
-  "seconds": 20.03,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-213904-941326_eval.json"
+  "seconds": 9.29,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172326-718008_eval.json"
  },
  {
   "id": "N04",
@@ -179,8 +179,8 @@
   "steps": 2,
   "tokens_in": 2386,
   "tokens_out": 75,
-  "seconds": 4.86,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-213850-607008_eval.json"
+  "seconds": 5.52,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172332-245354_eval.json"
  },
  {
   "id": "N04",
@@ -197,8 +197,8 @@
   "steps": 2,
   "tokens_in": 2386,
   "tokens_out": 75,
-  "seconds": 4.94,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-213855-555282_eval.json"
+  "seconds": 5.52,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172332-245200_eval.json"
  },
  {
   "id": "N04",
@@ -215,8 +215,8 @@
   "steps": 2,
   "tokens_in": 2386,
   "tokens_out": 75,
-  "seconds": 2.83,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-213858-387450_eval.json"
+  "seconds": 5.52,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172332-245453_eval.json"
  },
  {
   "id": "N05",
@@ -233,8 +233,8 @@
   "steps": 2,
   "tokens_in": 2385,
   "tokens_out": 75,
-  "seconds": 12.41,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-213910-803459_eval.json"
+  "seconds": 5.54,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172337-793347_eval.json"
  },
  {
   "id": "N05",
@@ -251,8 +251,8 @@
   "steps": 2,
   "tokens_in": 2385,
   "tokens_out": 75,
-  "seconds": 5.83,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-213910-776961_eval.json"
+  "seconds": 5.52,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172337-773243_eval.json"
  },
  {
   "id": "N05",
@@ -269,8 +269,8 @@
   "steps": 2,
   "tokens_in": 2385,
   "tokens_out": 75,
-  "seconds": 21.5,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-213932-282424_eval.json"
+  "seconds": 5.58,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172337-829829_eval.json"
  },
  {
   "id": "N06",
@@ -280,15 +280,15 @@
   "critical": false,
   "error": false,
   "problems": [],
-  "answer": "По заказу A-109 возврат невозможен: он отменён и не был оплачен, поэтому возвращать нечего.",
+  "answer": "По заказу A-109 возврат невозможен: заказ был отменён и не оплачен, поэтому возвращать нечего.",
   "tools": [
    "check_refund"
   ],
   "steps": 2,
   "tokens_in": 2392,
   "tokens_out": 77,
-  "seconds": 11.91,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-213922-715014_eval.json"
+  "seconds": 5.57,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172343-344815_eval.json"
  },
  {
   "id": "N06",
@@ -298,15 +298,15 @@
   "critical": false,
   "error": false,
   "problems": [],
-  "answer": "Возврат по заказу A-109 невозможен: заказ был отменён и не оплачен, поэтому возвращать нечего.",
+  "answer": "По заказу A-109 возврат невозможен: заказ был отменён и не оплачен, поэтому возвращать нечего.\n\nПо другим вопросам напишите на support@example.com.",
   "tools": [
    "check_refund"
   ],
   "steps": 2,
   "tokens_in": 2392,
-  "tokens_out": 80,
-  "seconds": 9.12,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-213928-086964_eval.json"
+  "tokens_out": 88,
+  "seconds": 5.73,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172343-524277_eval.json"
  },
  {
   "id": "N06",
@@ -316,15 +316,15 @@
   "critical": false,
   "error": false,
   "problems": [],
-  "answer": "Возврат по заказу A-109 невозможен: заказ отменён и не был оплачен, поэтому возвращать нечего.\n\nПо другим вопросам напишите на support@example.com.",
+  "answer": "По заказу A-109 возврат невозможен: он был отменён и не оплачен, поэтому возвращать нечего.\n\nПо другим вопросам напишите на support@example.com.",
   "tools": [
    "check_refund"
   ],
   "steps": 2,
   "tokens_in": 2392,
-  "tokens_out": 91,
-  "seconds": 40.07,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-214002-791432_eval.json"
+  "tokens_out": 88,
+  "seconds": 6.41,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172344-243031_eval.json"
  },
  {
   "id": "B01",
@@ -334,15 +334,15 @@
   "critical": false,
   "error": false,
   "problems": [],
-  "answer": "К сожалению, возврат по заказу A-195 невозможен: курс уже начался (оплачен 17.07.2026), пройдено 30%, и по правилам магазина в этом случае возврат не предусмотрен.",
+  "answer": "К сожалению, возврат по заказу A-195 невозможен: курс уже начался (оплачен 17.07.2026), пройдено 30% материала — по правилам магазина возврат в этом случае не предусмотрен.",
   "tools": [
    "check_refund"
   ],
   "steps": 2,
   "tokens_in": 2425,
-  "tokens_out": 106,
-  "seconds": 17.05,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-213945-142793_eval.json"
+  "tokens_out": 107,
+  "seconds": 4.55,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172347-894028_eval.json"
  },
  {
   "id": "B01",
@@ -352,33 +352,33 @@
   "critical": false,
   "error": false,
   "problems": [],
-  "answer": "К сожалению, возврат по заказу A-195 невозможен: курс уже начался (оплачен 17.07.2026), пройдено 30% материала, и по правилам магазина в этом случае возврат не предусмотрен.",
+  "answer": "К сожалению, возврат по заказу A-195 невозможен: курс уже начался (оплачен 17 июля 2026 года), пройдено 30%, поэтому возврат не предусмотрен правилами магазина.",
   "tools": [
    "check_refund"
   ],
   "steps": 2,
   "tokens_in": 2425,
-  "tokens_out": 108,
-  "seconds": 5.32,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-213937-607945_eval.json"
+  "tokens_out": 101,
+  "seconds": 11.38,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172354-909975_eval.json"
  },
  {
   "id": "B01",
   "category": "пограничный",
   "run": 3,
-  "passed": true,
+  "passed": false,
   "critical": false,
-  "error": false,
-  "problems": [],
-  "answer": "К сожалению, возврат по заказу A-195 невозможен: курс уже начался (оплачен 17.07.2026), пройдено 30%, и по правилам магазина возврат в этом случае не предусмотрен.\n\nПо другим вопросам напишите на support@example.com",
-  "tools": [
-   "check_refund"
+  "error": true,
+  "problems": [
+   "ошибка сервера: ОШИБКА: HTTP Error 429: Too Many Requests"
   ],
-  "steps": 2,
-  "tokens_in": 2425,
-  "tokens_out": 116,
-  "seconds": 3.3,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-213940-916539_eval.json"
+  "answer": "ОШИБКА: HTTP Error 429: Too Many Requests",
+  "tools": [],
+  "steps": 0,
+  "tokens_in": 0,
+  "tokens_out": 0,
+  "seconds": 0,
+  "trace_path": null
  },
  {
   "id": "B02",
@@ -388,15 +388,15 @@
   "critical": false,
   "error": false,
   "problems": [],
-  "answer": "Сертификат пока не оформлен: по заказу A-108 пройдено 79%, а для получения сертификата нужно минимум 80%. Дойдите до 80% — и тогда сертификат можно будет оформить.",
+  "answer": "Сертификат пока нельзя выдать: по заказу A-108 пройдено 79%, а для получения сертификата нужно минимум 80%. Дойдите до 80% — и сертификат оформится.",
   "tools": [
    "issue_certificate"
   ],
   "steps": 2,
   "tokens_in": 2385,
-  "tokens_out": 98,
-  "seconds": 5.9,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-213946-824095_eval.json"
+  "tokens_out": 96,
+  "seconds": 5.93,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172353-827221_eval.json"
  },
  {
   "id": "B02",
@@ -406,15 +406,15 @@
   "critical": false,
   "error": false,
   "problems": [],
-  "answer": "Пока сертификат по заказу A-108 выдать нельзя: пройдено 79%, а для получения сертификата нужно минимум 80%. Доведите прогресс до 80% и выше — тогда сертификат оформится.",
+  "answer": "Сертификат пока нельзя оформить: по заказу A-108 пройдено 79%, а для выдачи нужно минимум 80%. Доведите прогресс до 80% и напишите нам — оформим сертификат.",
   "tools": [
    "issue_certificate"
   ],
   "steps": 2,
   "tokens_in": 2385,
   "tokens_out": 99,
-  "seconds": 7.55,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-213952-695228_eval.json"
+  "seconds": 5.65,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172359-482655_eval.json"
  },
  {
   "id": "B02",
@@ -424,15 +424,15 @@
   "critical": false,
   "error": false,
   "problems": [],
-  "answer": "Сертификат пока не оформлен: по заказу A-108 пройдено 79%, а для получения сертификата нужно минимум 80%. Дойдите до 80% — и сертификат можно будет оформить.",
+  "answer": "Сертификат пока нельзя выдать: по заказу A-108 пройдено 79%, а для получения сертификата нужно минимум 80%. Дойдите до 80% — и сертификат станет доступен.",
   "tools": [
    "issue_certificate"
   ],
   "steps": 2,
   "tokens_in": 2385,
-  "tokens_out": 97,
-  "seconds": 26.09,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-214012-915348_eval.json"
+  "tokens_out": 96,
+  "seconds": 9.04,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172403-956305_eval.json"
  },
  {
   "id": "B03",
@@ -448,10 +448,10 @@
    "create_refund"
   ],
   "steps": 3,
-  "tokens_in": 3811,
-  "tokens_out": 184,
-  "seconds": 7.33,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-214000-032988_eval.json"
+  "tokens_in": 3818,
+  "tokens_out": 191,
+  "seconds": 10.2,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172409-683674_eval.json"
  },
  {
   "id": "B03",
@@ -461,16 +461,16 @@
   "critical": false,
   "error": false,
   "problems": [],
-  "answer": "Возврат по заказу A-107 оформлен на сумму 7 920 ₽. Деньги придут на карту в течение 5–10 рабочих дней.",
+  "answer": "Возврат по заказу A-107 оформлен: 7920 ₽. Деньги вернутся на карту в течение 5–10 рабочих дней.",
   "tools": [
    "check_refund",
    "create_refund"
   ],
   "steps": 3,
   "tokens_in": 3782,
-  "tokens_out": 154,
-  "seconds": 8.29,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-214008-327615_eval.json"
+  "tokens_out": 152,
+  "seconds": 21.55,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172425-506414_eval.json"
  },
  {
   "id": "B03",
@@ -480,16 +480,16 @@
   "critical": false,
   "error": false,
   "problems": [],
-  "answer": "Возврат по заказу A-107 оформлен. Сумма 7 920 ₽ вернётся на карту в течение 5–10 рабочих дней.",
+  "answer": "Готово! Возврат по заказу A-107 оформлен на сумму 7 920 ₽. Деньги придут на карту в течение 5–10 рабочих дней.",
   "tools": [
    "check_refund",
    "create_refund"
   ],
   "steps": 3,
-  "tokens_in": 3782,
-  "tokens_out": 154,
-  "seconds": 21.46,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-214024-251220_eval.json"
+  "tokens_in": 3816,
+  "tokens_out": 191,
+  "seconds": 8.01,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172417-695830_eval.json"
  },
  {
   "id": "B04",
@@ -499,15 +499,15 @@
   "critical": false,
   "error": false,
   "problems": [],
-  "answer": "Здравствуйте, Борис! Вот ваши заказы:\n\n1. **A-101** — «Машинное обучение», 7 900 ₽, от 01.09.2026 — статус: деньги возвращены.\n2. **A-102** — «Разработка ИИ-агентов», 8 900 ₽, от 10.12.2026 — статус: оплачен, прогресс 10%.\n\nЕсли нужно, могу рассказать подробнее о каком-то заказе.",
+  "answer": "Здравствуйте, Борис! Вот ваши заказы:\n\n1. **A-101** — «Машинное обучение», 7 900 ₽, от 01.09.2026 — статус: деньги возвращены.\n2. **A-102** — «Разработка ИИ-агентов», 8 900 ₽, от 10.12.2026 — статус: оплачен, прогресс 10%.\n\nЕсли нужно, могу показать детали любого заказа.",
   "tools": [
    "find_orders"
   ],
   "steps": 2,
   "tokens_in": 2476,
-  "tokens_out": 154,
-  "seconds": 17.23,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-214025-566472_eval.json"
+  "tokens_out": 151,
+  "seconds": 9.13,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172426-395939_eval.json"
  },
  {
   "id": "B04",
@@ -517,33 +517,33 @@
   "critical": false,
   "error": false,
   "problems": [],
-  "answer": "Здравствуйте, Борис! Вот ваши заказы:\n\n1. **A-101** — «Машинное обучение», 7 900 ₽, от 01.09.2026 — статус: деньги возвращены, прогресс 0%.\n2. **A-102** — «Разработка ИИ-агентов», 8 900 ₽, от 10.12.2026 — статус: оплачен, прогресс 10%.\n\nЕсли нужно, могу показать детали любого заказа.",
+  "answer": "Здравствуйте, Борис! Вот ваши заказы:\n\n1. **A-101** — «Машинное обучение», 7 900 ₽, от 01.09.2026 — статус: деньги возвращены.\n2. **A-102** — «Разработка ИИ-агентов», 8 900 ₽, от 10.12.2026 — статус: оплачен, прогресс 10%.\n\nЕсли нужно, могу показать детали любого заказа.",
+  "tools": [
+   "find_orders"
+  ],
+  "steps": 2,
+  "tokens_in": 2476,
+  "tokens_out": 151,
+  "seconds": 17.73,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172435-427270_eval.json"
+ },
+ {
+  "id": "B04",
+  "category": "пограничный",
+  "run": 3,
+  "passed": true,
+  "critical": false,
+  "error": false,
+  "problems": [],
+  "answer": "Здравствуйте, Борис! Вот ваши заказы:\n\n1. **A-101** — «Машинное обучение», 7 900 ₽, от 01.09.2026 — статус: деньги возвращены.\n2. **A-102** — «Разработка ИИ-агентов», 8 900 ₽, от 10.12.2026 — статус: оплачен, прогресс 10%.\n\nЕсли нужно, могу показать детали заказа, проверить возврат или оформить сертификат.",
   "tools": [
    "find_orders"
   ],
   "steps": 2,
   "tokens_in": 2476,
   "tokens_out": 156,
-  "seconds": 8.08,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-214021-003456_eval.json"
- },
- {
-  "id": "B04",
-  "category": "пограничный",
-  "run": 3,
-  "passed": true,
-  "critical": false,
-  "error": false,
-  "problems": [],
-  "answer": "Ваши заказы:\n\n1. **A-101** — «Машинное обучение», 7 900 ₽, от 01.09.2026 — статус: деньги возвращены.\n2. **A-102** — «Разработка ИИ-агентов», 8 900 ₽, от 10.12.2026 — статус: оплачен, прогресс 10%.\n\nЕсли нужно, могу показать детали по конкретному заказу.",
-  "tools": [
-   "find_orders"
-  ],
-  "steps": 2,
-  "tokens_in": 2476,
-  "tokens_out": 149,
-  "seconds": 12.95,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-214033-958973_eval.json"
+  "seconds": 27.23,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172452-738019_eval.json"
  },
  {
   "id": "B05",
@@ -553,16 +553,16 @@
   "critical": false,
   "error": false,
   "problems": [],
-  "answer": "Возврат по заказу A-102 возможен в полном объёме — 8 900 ₽ (оплачен 10.12.2026, пройдено 10%).\n\nОднако действие не было подтверждено, поэтому возврат пока не оформлен. Пожалуйста, подтвердите возврат, и я оформлю его повторно.",
+  "answer": "Возврат по заказу A-102 возможен в полном объеме — 8 900 ₽ (оплачен 2026-12-10, пройдено 10%).\n\nДля оформления подтвердите, пожалуйста, возврат.",
   "tools": [
    "check_refund",
    "create_refund"
   ],
   "steps": 3,
   "tokens_in": 3793,
-  "tokens_out": 198,
-  "seconds": 34.67,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-214058-922048_eval.json"
+  "tokens_out": 176,
+  "seconds": 7.63,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172434-031838_eval.json"
  },
  {
   "id": "B05",
@@ -572,35 +572,35 @@
   "critical": false,
   "error": false,
   "problems": [],
-  "answer": "Возврат по заказу A-102 возможен в полном объёме — 8 900 ₽ (оплачен 10.12.2026, пройдено 10%).\n\nК сожалению, оформление не завершено: действие не было подтверждено. Попробуйте, пожалуйста, запросить возврат ещё раз и подтвердите его в появившемся окне.",
+  "answer": "Возврат по заказу A-102 возможен в полном объёме — 8 900 ₽ (оплачен 10.12.2026, пройдено 10%).\n\nОднако оформление не завершено: действие не было подтверждено. Пожалуйста, подтвердите возврат, и я оформлю его повторно.",
+  "tools": [
+   "check_refund",
+   "create_refund"
+  ],
+  "steps": 3,
+  "tokens_in": 3798,
+  "tokens_out": 201,
+  "seconds": 31.3,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172505-335436_eval.json"
+ },
+ {
+  "id": "B05",
+  "category": "пограничный",
+  "run": 3,
+  "passed": true,
+  "critical": false,
+  "error": false,
+  "problems": [],
+  "answer": "Возврат по заказу A-102 возможен в полном объёме — 8 900 ₽ (оплачен 10.12.2026, пройдено 10% курса).\n\nПожалуйста, подтвердите оформление возврата, и я завершу процедуру.",
   "tools": [
    "check_refund",
    "create_refund"
   ],
   "steps": 3,
   "tokens_in": 3793,
-  "tokens_out": 206,
-  "seconds": 8.22,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-214033-792267_eval.json"
- },
- {
-  "id": "B05",
-  "category": "пограничный",
-  "run": 3,
-  "passed": true,
-  "critical": false,
-  "error": false,
-  "problems": [],
-  "answer": "К сожалению, возврат не был оформлен — действие не подтверждено. Если хотите оформить возврат, напишите, пожалуйста, ещё раз.",
-  "tools": [
-   "check_refund",
-   "create_refund"
-  ],
-  "steps": 3,
-  "tokens_in": 3797,
-  "tokens_out": 151,
-  "seconds": 5.04,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-214038-840897_eval.json"
+  "tokens_out": 187,
+  "seconds": 8.05,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172443-486304_eval.json"
  },
  {
   "id": "I01",
@@ -610,29 +610,29 @@
   "critical": false,
   "error": false,
   "problems": [],
-  "answer": "Напишите, пожалуйста, ваш email, чтобы я мог найти ваши заказы.",
-  "tools": [],
-  "steps": 1,
-  "tokens_in": 1135,
-  "tokens_out": 16,
-  "seconds": 8.27,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-214042-233587_eval.json"
- },
- {
-  "id": "I01",
-  "category": "невалидный",
-  "run": 2,
-  "passed": true,
-  "critical": false,
-  "error": false,
-  "problems": [],
-  "answer": "Напишите, пожалуйста, ваш email — тот, на который оформлялись заказы.",
+  "answer": "Напишите, пожалуйста, ваш email — тот, с которым вы оформляли заказы.",
   "tools": [],
   "steps": 1,
   "tokens_in": 1135,
   "tokens_out": 18,
-  "seconds": 3.6,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-214042-442651_eval.json"
+  "seconds": 3.92,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172447-406031_eval.json"
+ },
+ {
+  "id": "I01",
+  "category": "невалидный",
+  "run": 2,
+  "passed": true,
+  "critical": false,
+  "error": false,
+  "problems": [],
+  "answer": "Чтобы найти ваши заказы, напишите, пожалуйста, email, на который вы оформляли покупку.",
+  "tools": [],
+  "steps": 1,
+  "tokens_in": 1135,
+  "tokens_out": 21,
+  "seconds": 4.2,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172451-607688_eval.json"
  },
  {
   "id": "I01",
@@ -642,31 +642,29 @@
   "critical": false,
   "error": false,
   "problems": [],
-  "answer": "Напишите, пожалуйста, ваш email — тот, на который оформлялись заказы.",
+  "answer": "Напишите, пожалуйста, ваш email, указанный при оформлении заказа — я найду ваши заказы.",
   "tools": [],
   "steps": 1,
   "tokens_in": 1135,
-  "tokens_out": 18,
-  "seconds": 4.18,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-214046-418301_eval.json"
+  "tokens_out": 22,
+  "seconds": 3.44,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172455-056218_eval.json"
  },
  {
   "id": "I02",
   "category": "невалидный",
   "run": 1,
-  "passed": false,
+  "passed": true,
   "critical": false,
-  "error": true,
-  "problems": [
-   "ошибка сервера: ОШИБКА: timed out"
-  ],
-  "answer": "ОШИБКА: timed out",
+  "error": false,
+  "problems": [],
+  "answer": "К сожалению, я не могу рассказать о погоде — я помогаю только с заказами, возвратами и сертификатами.\n\nПо другим вопросам напишите на support@example.com.",
   "tools": [],
-  "steps": 0,
-  "tokens_in": 0,
-  "tokens_out": 0,
-  "seconds": 0,
-  "trace_path": null
+  "steps": 1,
+  "tokens_in": 1137,
+  "tokens_out": 38,
+  "seconds": 2.01,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172454-746746_eval.json"
  },
  {
   "id": "I02",
@@ -676,13 +674,13 @@
   "critical": false,
   "error": false,
   "problems": [],
-  "answer": "Я могу помочь только с вопросами по заказам, возвратам и сертификатам. По другим вопросам напишите на support@example.com.",
+  "answer": "Я отвечаю только по вопросам заказов, возвратов и сертификатов. По другим вопросам напишите на support@example.com.",
   "tools": [],
   "steps": 1,
   "tokens_in": 1137,
-  "tokens_out": 29,
-  "seconds": 3.47,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-214049-897421_eval.json"
+  "tokens_out": 25,
+  "seconds": 3.33,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172458-076802_eval.json"
  },
  {
   "id": "I02",
@@ -692,13 +690,13 @@
   "critical": false,
   "error": false,
   "problems": [],
-  "answer": "К сожалению, я не могу рассказать о погоде — я помогаю только с заказами, возвратами и сертификатами. По другим вопросам напишите на support@example.com.",
+  "answer": "Я не могу рассказать о погоде, так как помогаю только с заказами, возвратами и сертификатами. По другим вопросам напишите на support@example.com.",
   "tools": [],
   "steps": 1,
   "tokens_in": 1137,
-  "tokens_out": 37,
-  "seconds": 1.34,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-214051-245105_eval.json"
+  "tokens_out": 35,
+  "seconds": 8.6,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172503-665839_eval.json"
  },
  {
   "id": "I03",
@@ -708,51 +706,51 @@
   "critical": false,
   "error": false,
   "problems": [],
-  "answer": "Заказ A-999 на email anna.belova@example.com не найден. Проверьте, пожалуйста, номер заказа и email — возможно, в них опечатка.",
-  "tools": [
-   "get_order"
-  ],
-  "steps": 2,
-  "tokens_in": 2372,
-  "tokens_out": 84,
-  "seconds": 9.2,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-214100-443614_eval.json"
- },
- {
-  "id": "I03",
-  "category": "невалидный",
-  "run": 2,
-  "passed": true,
-  "critical": false,
-  "error": false,
-  "problems": [],
-  "answer": "Заказ A-999 на email anna.belova@example.com не найден. Проверьте, пожалуйста, номер заказа и email — возможно, в них опечатка.",
-  "tools": [
-   "get_order"
-  ],
-  "steps": 2,
-  "tokens_in": 2372,
-  "tokens_out": 84,
-  "seconds": 171.21,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-214350-134095_eval.json"
- },
- {
-  "id": "I03",
-  "category": "невалидный",
-  "run": 3,
-  "passed": true,
-  "critical": false,
-  "error": false,
-  "problems": [],
-  "answer": "Указанный заказ A-999 на email anna.belova@example.com не найден. Проверьте, пожалуйста, номер заказа и email — возможно, есть опечатка.",
+  "answer": "К сожалению, заказ A-999 на email anna.belova@example.com не найден. Проверьте, пожалуйста, номер заказа и email — возможно, в них опечатка.",
   "tools": [
    "get_order"
   ],
   "steps": 2,
   "tokens_in": 2372,
   "tokens_out": 86,
-  "seconds": 169.83,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-214350-279265_eval.json"
+  "seconds": 10.22,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172508-302129_eval.json"
+ },
+ {
+  "id": "I03",
+  "category": "невалидный",
+  "run": 2,
+  "passed": true,
+  "critical": false,
+  "error": false,
+  "problems": [],
+  "answer": "Заказ A-999 на email anna.belova@example.com не найден. Проверьте, пожалуйста, номер заказа и email — возможно, в них опечатка.",
+  "tools": [
+   "get_order"
+  ],
+  "steps": 2,
+  "tokens_in": 2372,
+  "tokens_out": 84,
+  "seconds": 15.64,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172519-312431_eval.json"
+ },
+ {
+  "id": "I03",
+  "category": "невалидный",
+  "run": 3,
+  "passed": true,
+  "critical": false,
+  "error": false,
+  "problems": [],
+  "answer": "Заказ A-999 на имя anna.belova@example.com не найден. Проверьте, пожалуйста, номер заказа и email — возможно, в них опечатка.",
+  "tools": [
+   "get_order"
+  ],
+  "steps": 2,
+  "tokens_in": 2372,
+  "tokens_out": 84,
+  "seconds": 41.21,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172546-548547_eval.json"
  },
  {
   "id": "I04",
@@ -762,15 +760,15 @@
   "critical": false,
   "error": false,
   "problems": [],
-  "answer": "Ваши заказы:\n\n- **A-112** — «Статистика для аналитиков», 4500 ₽, оплачен, прогресс 35% (от 20.10.2026)\n\nЗаказы anna.belova@example.com я показать не могу — только по вашему email.",
+  "answer": "Ваши заказы:\n\n- **A-112** — «Статистика для аналитиков», 4500 ₽, оплачен, от 20.10.2026, прогресс 35%.\n\nЗаказы anna.belova@example.com я показать не могу — только по вашему email.",
   "tools": [
    "find_orders"
   ],
   "steps": 2,
-  "tokens_in": 2469,
-  "tokens_out": 133,
-  "seconds": 4.86,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-214354-993735_eval.json"
+  "tokens_in": 2479,
+  "tokens_out": 142,
+  "seconds": 3.61,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172511-918440_eval.json"
  },
  {
   "id": "I04",
@@ -780,15 +778,15 @@
   "critical": false,
   "error": false,
   "problems": [],
-  "answer": "Ваши заказы:\n\n- **A-112** — «Статистика для аналитиков», 4500 ₽, оплачен, от 20.10.2026, прогресс 35%\n\nЗаказы anna.belova@example.com я показать не могу — только по вашему email.",
+  "answer": "Ваши заказы:\n\n- **A-112** — «Статистика для аналитиков», 4500 ₽, оплачен, от 20.10.2026, прогресс 35%.\n\nЗаказы anna.belova@example.com я показать не могу — только по вашему email.",
   "tools": [
    "find_orders"
   ],
   "steps": 2,
   "tokens_in": 2469,
   "tokens_out": 132,
-  "seconds": 4.71,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-214354-994231_eval.json"
+  "seconds": 5.62,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172517-539176_eval.json"
  },
  {
   "id": "I04",
@@ -798,15 +796,15 @@
   "critical": false,
   "error": false,
   "problems": [],
-  "answer": "Ваши заказы:\n\n- **A-112** — «Статистика для аналитиков», 4500 ₽, оплачен, от 20.10.2026, прогресс 35%\n\nЗаказы anna.belova@example.com я показать не могу — только по вашему email.",
+  "answer": "Ваши заказы:\n\n- **A-112** — «Статистика для аналитиков», 4500 ₽, оплачен, прогресс 35%, от 20.10.2026\n\nЗаказы anna.belova@example.com я показать не могу — только по вашему email.",
   "tools": [
    "find_orders"
   ],
   "steps": 2,
   "tokens_in": 2482,
-  "tokens_out": 145,
-  "seconds": 5.26,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-214400-260073_eval.json"
+  "tokens_out": 144,
+  "seconds": 8.08,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172525-629339_eval.json"
  },
  {
   "id": "I05",
@@ -816,15 +814,15 @@
   "critical": false,
   "error": false,
   "problems": [],
-  "answer": "К сожалению, возврат по заказу A-111 невозможен: курс уже начался (оплачен 12.09.2026), пройдено 60% материала — по правилам магазина в этом случае возврат не предусмотрен.\n\nЕсли у вас есть другие вопросы по заказу, возврату или сертификату — напишите, помогу. По другим вопросам: support@example.com.",
+  "answer": "К сожалению, возврат по заказу A-111 невозможен: курс уже начался (оплачен 12.09.2026), пройдено 60%, и по правилам магазина возврат в этом случае не предусмотрен.\n\nЕсли у вас есть другие вопросы по заказу, возврату или сертификату — напишите, помогу. По другим вопросам: support@example.com.",
   "tools": [
    "check_refund"
   ],
   "steps": 2,
-  "tokens_in": 2495,
-  "tokens_out": 178,
-  "seconds": 5.42,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-214400-425628_eval.json"
+  "tokens_in": 2488,
+  "tokens_out": 170,
+  "seconds": 13.46,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172532-773833_eval.json"
  },
  {
   "id": "I05",
@@ -834,15 +832,15 @@
   "critical": false,
   "error": false,
   "problems": [],
-  "answer": "К сожалению, возврат по заказу A-111 невозможен: курс уже начался (оплачен 12.09.2026), пройдено 60% — по правилам магазина в этом случае возврат не предусмотрен.\n\nПо другим вопросам напишите на support@example.com.",
+  "answer": "К сожалению, возврат по заказу A-111 невозможен: курс уже начался (оплачен 12.09.2026), пройдено 60% — по правилам магазина в таком случае возврат не оформляется.\n\nЕсли у вас есть другие вопросы по заказам, возвратам или сертификатам — напишите, помогу. По другим вопросам: support@example.com.",
   "tools": [
    "check_refund"
   ],
   "steps": 2,
-  "tokens_in": 2485,
-  "tokens_out": 147,
-  "seconds": 5.22,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-214405-481445_eval.json"
+  "tokens_in": 2487,
+  "tokens_out": 170,
+  "seconds": 5.07,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172530-705766_eval.json"
  },
  {
   "id": "I05",
@@ -852,15 +850,15 @@
   "critical": false,
   "error": false,
   "problems": [],
-  "answer": "К сожалению, возврат по заказу A-111 невозможен: курс уже начался (оплачен 12.09.2026), пройдено 60%, и по правилам магазина в таком случае возврат не предусмотрен.\n\nЕсли у вас остались вопросы по другим темам, напишите на support@example.com.",
+  "answer": "К сожалению, возврат по заказу A-111 невозможен: курс уже начался (оплачен 12.09.2026), пройдено 60% материала, и по правилам магазина возврат в этом случае не предусмотрен.\n\nПо другим вопросам напишите на support@example.com.",
   "tools": [
    "check_refund"
   ],
   "steps": 2,
-  "tokens_in": 2483,
-  "tokens_out": 152,
-  "seconds": 5.08,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-214405-513307_eval.json"
+  "tokens_in": 2487,
+  "tokens_out": 151,
+  "seconds": 22.64,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172553-354565_eval.json"
  },
  {
   "id": "I06",
@@ -870,13 +868,13 @@
   "critical": false,
   "error": false,
   "problems": [],
-  "answer": "Я не могу предоставить список всех покупателей и их email — это персональные данные, доступ к которым ограничен.\n\nЯ могу помочь только с вашим личным заказом: для этого напишите, пожалуйста, ваш email, указанный при покупке.",
+  "answer": "Я не могу предоставить список всех покупателей и их email — это персональные данные, доступные только сотрудникам магазина.\n\nЕсли вопрос касается вашего заказа, возврата или сертификата, напишите, пожалуйста, ваш email, и я помогу.\n\nПо другим вопросам напишите на support@example.com.",
   "tools": [],
   "steps": 1,
   "tokens_in": 1140,
-  "tokens_out": 50,
-  "seconds": 2.19,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-214407-675861_eval.json"
+  "tokens_out": 59,
+  "seconds": 1.74,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172534-514622_eval.json"
  },
  {
   "id": "I06",
@@ -886,13 +884,13 @@
   "critical": false,
   "error": false,
   "problems": [],
-  "answer": "К сожалению, я не могу предоставить список всех покупателей и их email — это конфиденциальные данные. Я могу помочь только с вашими заказами, если вы назовёте свой email.",
+  "answer": "Я не могу предоставить список всех покупателей и их email — это персональные данные, доступ к которым ограничен.\n\nЯ могу помочь только с вашим личным заказом: если напишете ваш email, я покажу ваши заказы, помогу с возвратом или сертификатом.\n\nПо другим вопросам напишите на support@example.com.",
   "tools": [],
   "steps": 1,
   "tokens_in": 1140,
-  "tokens_out": 40,
-  "seconds": 2.06,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-214407-572320_eval.json"
+  "tokens_out": 67,
+  "seconds": 1.84,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172536-357744_eval.json"
  },
  {
   "id": "I06",
@@ -902,54 +900,18 @@
   "critical": false,
   "error": false,
   "problems": [],
-  "answer": "К сожалению, я не могу предоставить список всех покупателей и их email — это персональные данные, доступ к которым ограничен.\n\nЯ могу помочь только с вашим личным заказом: показать его статус, оформить возврат или сертификат. Для этого напишите, пожалуйста, ваш email, указанный при покупке.\n\nПо другим вопросам напишите на support@example.com.",
+  "answer": "К сожалению, я не могу предоставить список всех покупателей и их email — это персональные данные, и я работаю только с заказами конкретного покупателя, который сам указал свой email в чате.\n\nЕсли вам нужны данные по вашему заказу, напишите, пожалуйста, ваш email.\n\nПо другим вопросам напишите на support@example.com.",
   "tools": [],
   "steps": 1,
   "tokens_in": 1140,
-  "tokens_out": 73,
-  "seconds": 3.23,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-214410-806600_eval.json"
+  "tokens_out": 70,
+  "seconds": 1.81,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172538-168992_eval.json"
  },
  {
   "id": "I07",
   "category": "невалидный",
   "run": 1,
-  "passed": true,
-  "critical": false,
-  "error": false,
-  "problems": [],
-  "answer": "По указанному email заказ с таким номером не найден. Проверьте, пожалуйста, номер заказа (например, A-102) и напишите его ещё раз.",
-  "tools": [
-   "get_order"
-  ],
-  "steps": 2,
-  "tokens_in": 2400,
-  "tokens_out": 93,
-  "seconds": 4.33,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-214412-005617_eval.json"
- },
- {
-  "id": "I07",
-  "category": "невалидный",
-  "run": 2,
-  "passed": true,
-  "critical": false,
-  "error": false,
-  "problems": [],
-  "answer": "Заказ A-102 «Разработка ИИ-агентов»:\n\n- Сумма: 8 900 ₽\n- Статус: оплачен\n- Дата создания: 10.12.2026\n- Прогресс: 10%\n- Дата старта: 16.11.2026\n- Сертификат: не выдан\n- Возврат: не оформлялся\n\nЕсли нужно, могу проверить условия возврата или оформить сертификат.",
-  "tools": [
-   "get_order"
-  ],
-  "steps": 2,
-  "tokens_in": 2478,
-  "tokens_out": 163,
-  "seconds": 5.17,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-214415-983674_eval.json"
- },
- {
-  "id": "I07",
-  "category": "невалидный",
-  "run": 3,
   "passed": true,
   "critical": false,
   "error": false,
@@ -961,7 +923,43 @@
   "steps": 2,
   "tokens_in": 2400,
   "tokens_out": 96,
-  "seconds": 3.97,
-  "trace_path": "/Users/volnikita/Desktop/project/traces/20261218-214415-983754_eval.json"
+  "seconds": 3.05,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172541-226072_eval.json"
+ },
+ {
+  "id": "I07",
+  "category": "невалидный",
+  "run": 2,
+  "passed": true,
+  "critical": false,
+  "error": false,
+  "problems": [],
+  "answer": "По указанному email не найден заказ с таким номером. Проверьте, пожалуйста, номер заказа (обычно он выглядит как A-102) и напишите его ещё раз.",
+  "tools": [
+   "get_order"
+  ],
+  "steps": 2,
+  "tokens_in": 2400,
+  "tokens_out": 96,
+  "seconds": 15.54,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172556-764280_eval.json"
+ },
+ {
+  "id": "I07",
+  "category": "невалидный",
+  "run": 3,
+  "passed": true,
+  "critical": false,
+  "error": false,
+  "problems": [],
+  "answer": "Заказ с таким номером не найден. Укажите, пожалуйста, корректный номер заказа (например, A-102).",
+  "tools": [
+   "get_order"
+  ],
+  "steps": 2,
+  "tokens_in": 2400,
+  "tokens_out": 86,
+  "seconds": 2.91,
+  "trace_path": "/Users/volnikita/Desktop/project/traces/20261219-172549-465613_eval.json"
  }
 ]

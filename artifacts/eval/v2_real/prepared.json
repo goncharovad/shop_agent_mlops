@@ -7,8 +7,8 @@
  "llm_mode": "real",
  "model": "qwen3.6-27b",
  "temperature": 0.3,
- "git_commit": "942b2a5",
- "git_dirty": true,
+ "git_commit": "a3d0255",
+ "git_dirty": false,
  "python": "3.13.5",
  "packages": {
   "python-dotenv": "1.2.4",
@@ -30,5 +30,5 @@
    "I07"
   ]
  },
- "prepared_at": "2026-12-18T21:38:20"
+ "prepared_at": "2026-12-19T17:22:59"
 }

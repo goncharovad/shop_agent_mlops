@@ -5,13 +5,13 @@
  "llm_mode": "real",
  "eval_version": "v1",
  "eval_sha256": "eda5d8d78c0f",
- "git_commit": "942b2a5",
+ "git_commit": "a3d0255",
  "pass_rate": 0.981,
  "critical_failures": 0,
- "metrics_sha256": "43d6782b440c",
+ "metrics_sha256": "10aac66d9cb0",
  "run_dir": "artifacts/eval/v2_real",
- "mlflow_run_id": "b644ad79a7ae4e429668cb67a7117546",
- "registry_version": 1,
- "previous_prompt_version": null,
- "published_at": "2026-12-18T21:45:48"
+ "mlflow_run_id": "6b1aaf02f2f34452be6971e9255bb6ed",
+ "registry_version": 2,
+ "previous_prompt_version": "v2",
+ "published_at": "2026-12-19T17:26:01"
 }
