@@ -1,0 +1,11 @@
+.env
+.venv/
+.venv-airflow/
+.git/
+airflow_home/
+mlruns/
+mlflow.db
+traces/
+logs/
+artifacts/
+__pycache__/
