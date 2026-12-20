@@ -1,0 +1,13 @@
+2026-12-20 17:23:20,573 INFO request_id=5372029d status=ok prompt=v2 mode=real steps=2 tokens=2670 processing_ms=3855.48
+2026-12-20 17:23:25,946 INFO request_id=7c45f3df status=ok prompt=v2 mode=real steps=2 tokens=3030 processing_ms=5353.78
+2026-12-20 17:23:28,552 INFO request_id=c7cba6ac status=ok prompt=v2 mode=real steps=2 tokens=2461 processing_ms=2579.35
+2026-12-20 17:23:31,462 INFO request_id=9f39d2a8 status=ok prompt=v2 mode=real steps=2 tokens=2481 processing_ms=2884.37
+2026-12-20 17:23:34,533 INFO request_id=960ba848 status=ok prompt=v2 mode=real steps=2 tokens=2531 processing_ms=3045.41
+2026-12-20 17:23:37,473 INFO request_id=472cdb3c status=ok prompt=v2 mode=real steps=2 tokens=2469 processing_ms=2914.27
+2026-12-20 17:23:38,608 INFO request_id=57778b6a status=ok prompt=v2 mode=real steps=1 tokens=1153 processing_ms=1112.32
+2026-12-20 17:23:39,846 INFO request_id=7d7b4c21 status=ok prompt=v2 mode=real steps=1 tokens=1174 processing_ms=1209.15
+2026-12-20 17:23:42,725 INFO request_id=5b84f605 status=ok prompt=v2 mode=real steps=2 tokens=2461 processing_ms=2854.10
+2026-12-20 17:23:46,132 INFO request_id=54050f3d status=ok prompt=v2 mode=real steps=2 tokens=2602 processing_ms=3380.76
+2026-12-20 17:23:49,861 INFO request_id=5a8f3d77 status=ok prompt=v2 mode=real steps=2 tokens=2626 processing_ms=3714.26
+2026-12-20 17:23:51,532 INFO request_id=215eb102 status=ok prompt=v2 mode=real steps=1 tokens=1193 processing_ms=1644.83
+2026-12-20 17:23:51,558 INFO request_id=f0098737 status=invalid prompt=v2 mode=real path=/ask

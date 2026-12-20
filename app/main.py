@@ -3,7 +3,9 @@ import logging
 from time import perf_counter
 from uuid import uuid4
 from urllib.error import URLError
-from fastapi import FastAPI
+from fastapi import FastAPI, Request
+from fastapi.encoders import jsonable_encoder
+from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
 from pydantic import BaseModel, Field, field_validator
 from agent.database import fresh_db
@@ -46,6 +48,13 @@ class AskResponse(BaseModel):
     tokens_in: int
     tokens_out: int
 
+@app.exception_handler(RequestValidationError)
+def invalid_request(request: Request, error: RequestValidationError):
+    #некорректный ввод тоже попадает в журнал со своим request_id, модель не вызывается
+    request_id = uuid4().hex[:8]
+    log.info("request_id=%s status=invalid prompt=%s mode=%s path=%s",
+             request_id, PROMPT_VERSION, LLM_MODE, request.url.path)
+    return JSONResponse(status_code=422, content={"detail": jsonable_encoder(error.errors()), "request_id": request_id})
 
 @app.get("/health")
 def health() -> dict[str, str]:
