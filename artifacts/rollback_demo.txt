@@ -1,0 +1,37 @@
+Демонстрация выпуска и отката, 2026-12-20 16:24:09
+Образ shop-agent:3158dd5 (коммит 3158dd5), модель qwen3.6-27b, ключ передается только из .env при запуске
+
+### 1. Выпущенная версия v2 (gate пройден, Registry shop_agent_prompt/2 @production)
+$ docker run ... -e PROMPT_VERSION=v2 shop-agent:3158dd5 && ./smoke_test.sh
+{"status":"ok","llm_mode":"real"}
+{"prompt_version":"v2","prompt_sha256":"c6c4267410fd","model":"qwen3.6-27b","llm_mode":"real"}
+{"answer":"Здравствуйте, Борис! Вот ваши заказы:\n\n1. **A-101** — «Машинное обучение»\n   - Сумма: 7 900 ₽\n   - Статус: деньги возвращены\n   - Дата: 01.09.2026\n   - Прогресс: 0%\n\n2. **A-102** — «Разработка ИИ-агентов»\n   - Сумма: 8 900 ₽\n   - Статус: оплачен\n   - Дата: 10.12.2026\n   - Прогресс: 10%\n\nЕсли нужно, могу показать детали любого заказа.","prompt_version":"v2","model":"qwen3.6-27b","llm_mode":"real","request_id":"a393b4ff","processing_ms":3930.52,"steps":2,"tokens_in":2477,"tokens_out":193}
+smoke-test пройден: http://localhost:8000
+код выхода smoke-test: 0
+
+### 2. Инцидент: нужно срочно вернуться к предыдущей версии промпта v1
+$ docker run ... -e PROMPT_VERSION=v1 shop-agent:3158dd5 && ./smoke_test.sh
+{"status":"ok","llm_mode":"real"}
+{"prompt_version":"v1","prompt_sha256":"6da1cd512e74","model":"qwen3.6-27b","llm_mode":"real"}
+{"answer":"Здравствуйте, Борис! Вот ваши заказы:\n\n1. **A-101** — «Машинное обучение», 7 900 ₽, от 01.09.2026 — статус: деньги возвращены\n2. **A-102** — «Разработка ИИ-агентов», 8 900 ₽, от 10.12.2026 — статус: оплачен, прогресс 10%\n\nЕсли нужно — могу показать детали, проверить возврат или оформить сертификат.","prompt_version":"v1","model":"qwen3.6-27b","llm_mode":"real","request_id":"5daf4e44","processing_ms":3165.39,"steps":2,"tokens_in":1823,"tokens_out":153}
+smoke-test пройден: http://localhost:8000
+код выхода smoke-test: 0
+
+### 3. Причина устранена, возврат на выпущенную версию v2
+$ docker run ... -e PROMPT_VERSION=v2 shop-agent:3158dd5 && ./smoke_test.sh
+{"status":"ok","llm_mode":"real"}
+{"prompt_version":"v2","prompt_sha256":"c6c4267410fd","model":"qwen3.6-27b","llm_mode":"real"}
+{"answer":"Здравствуйте, Борис! Вот ваши заказы:\n\n1. **A-101** — «Машинное обучение», 7 900 ₽, от 01.09.2026. Статус: деньги возвращены. Прогресс: 0%.\n2. **A-102** — «Разработка ИИ-агентов», 8 900 ₽, от 10.12.2026. Статус: оплачен. Прогресс: 10%.\n\nЕсли нужно, могу показать детали любого заказа.","prompt_version":"v2","model":"qwen3.6-27b","llm_mode":"real","request_id":"240b40d7","processing_ms":3696.09,"steps":2,"tokens_in":2477,"tokens_out":165}
+smoke-test пройден: http://localhost:8000
+код выхода smoke-test: 0
+
+### 4. Журнал контейнера: у каждого запроса версия промпта и request_id
+$ docker logs shop-agent
+(журнал контейнера пересоздается при каждом запуске, ниже последний запуск v2)
+2026-12-20 11:24:33,988 INFO request_id=240b40d7 status=ok prompt=v2 mode=real steps=2 tokens=2642 processing_ms=3696.09
+
+### 5. Откат в Registry: алиас production на предыдущий проверенный выпуск и обратно
+$ mlflow.genai.set_prompt_alias('shop_agent_prompt', alias='production', version=N)
+до отката:       prompts:/shop_agent_prompt@production -> версия 2 (prompt_version v2, run 6b1aaf02f2f34452be6971e9255bb6ed)
+после отката:    prompts:/shop_agent_prompt@production -> версия 1 (prompt_version v2, run b644ad79a7ae4e429668cb67a7117546)
+после возврата:  prompts:/shop_agent_prompt@production -> версия 2 (prompt_version v2, run 6b1aaf02f2f34452be6971e9255bb6ed)
