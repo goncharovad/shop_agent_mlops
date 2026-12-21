@@ -9,7 +9,7 @@
 | Quality gate | пройден: pass_rate 0.981, критических 0 (порог 0.9 и 0) |
 | MLflow run | `6b1aaf02f2f34452be6971e9255bb6ed` (запуск Airflow `manual__2026-12-19T12:22:58`) |
 | Registry | `shop_agent_prompt` версия 2, алиас `production` |
-| Docker-образ | `shop-agent:3158dd5` (тег = коммит, из которого собран образ) |
+| Docker-образ | `shop-agent:acb817d` (тег = коммит, из которого собран образ) |
 | Запись о выпуске | `artifacts/release.json` |
 
 ## Как выпускается версия

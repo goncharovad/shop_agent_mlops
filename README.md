@@ -131,8 +131,8 @@ curl -X POST http://localhost:8000/ask -H "Content-Type: application/json" \
 ## Docker
 
 ```bash
-docker build -t shop-agent:3158dd5 .
-docker run -d --name shop-agent -p 8000:8000 --env-file .env shop-agent:3158dd5
+docker build -t shop-agent:acb817d .
+docker run -d --name shop-agent -p 8000:8000 --env-file .env shop-agent:acb817d
 ./smoke_test.sh
 docker rm -f shop-agent
 ```

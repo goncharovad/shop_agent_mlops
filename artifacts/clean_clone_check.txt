@@ -1,0 +1,20 @@
+Проверка с чистого клона, 21.12.2026
+Репозиторий: https://github.com/goncharovad/shop_agent_mlops.git, коммит acb817d
+Окружение: macOS, Python 3.13.5, новая папка, новый .venv, без .env (ключа нет)
+
+1. pip install -r requirements.txt                      -> без ошибок
+2. python -m pytest -q                                  -> 36 passed, 1 warning
+3. LLM_MODE=fake PROMPT_VERSION=v2:
+   python -m pipeline.prepare                           -> 18 случаев, промпт v2, режим fake
+   python -m pipeline.evaluate                          -> pass_rate 0.778 (42/54), критических 0, ошибок сервера 0
+   python -m pipeline.validate                          -> ЗАБЛОКИРОВАНО, pass_rate 0.778 ниже порога 0.9, код выхода 1
+   python -m pytest -q tests/test_gate.py -k saved_real -> 1 passed (gate на сохраненном реальном прогоне v2)
+4. docker build, docker run -e LLM_MODE=fake (без ключа):
+   ./smoke_test.sh                                      -> health ok, version v2 c6c4267410fd, ответ на вопрос, код выхода 0
+   POST /ask с вопросом из пробелов                     -> 422
+   docker logs                                          -> request_id=... status=ok prompt=v2 mode=fake
+                                                           request_id=... status=invalid prompt=v2 mode=fake path=/ask
+
+Образ shop-agent:acb817d с ключом из .env (реальная модель), 21.12.2026:
+   ./smoke_test.sh -> health ok (real), version v2 c6c4267410fd qwen3.6-27b,
+   ответ с заказами A-101 и A-102, 3974 мс, 2477 + 196 токенов, smoke-test пройден

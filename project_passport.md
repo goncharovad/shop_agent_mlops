@@ -72,7 +72,7 @@
 ## 6. Сервис, Docker, тесты, CI
 
 - **API:** `POST /ask` (200 / 422 некорректный ввод без вызова модели / 503 сбой провайдера с request_id), `GET /health`, `GET /version`
-- **Docker:** образ `shop-agent:3158dd5` (python:3.13-slim, только зависимости сервиса, ключ передается через `--env-file`, в образ не попадает)
+- **Docker:** образ `shop-agent:acb817d` (python:3.13-slim, только зависимости сервиса, ключ передается через `--env-file`, в образ не попадает); smoke-test на реальной модели 21.12 пройден. Откат 20.12 демонстрировался на предыдущем образе `shop-agent:3158dd5`
 - **Smoke-test:** `./smoke_test.sh` — health, version, один настоящий вопрос; пройден в режимах fake и real
 - **Тесты:** 36 (`python -m pytest -q`): инструменты, fake-модель, API с ошибками ввода и таймаутом провайдера, quality gate на сохраненном реальном прогоне
 - **CI:** GitHub Actions `.github/workflows/ci.yml` — тесты и quality gate без ключа, скриншоты `artifacts/ci_*.png`
@@ -98,6 +98,6 @@
 python -m pytest -q
 LLM_MODE=fake PROMPT_VERSION=v2 python -m pipeline.prepare && LLM_MODE=fake PROMPT_VERSION=v2 python -m pipeline.evaluate && LLM_MODE=fake PROMPT_VERSION=v2 python -m pipeline.validate
 mlflow ui --backend-store-uri sqlite:///mlflow.db
-docker build -t shop-agent:3158dd5 . && docker run -d --name shop-agent -p 8000:8000 --env-file .env shop-agent:3158dd5 && ./smoke_test.sh
+docker build -t shop-agent:acb817d . && docker run -d --name shop-agent -p 8000:8000 --env-file .env shop-agent:acb817d && ./smoke_test.sh
 ```
 Все команды и типичные сбои в README
